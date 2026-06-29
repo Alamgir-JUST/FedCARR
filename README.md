@@ -183,7 +183,7 @@ If you use this code or findings, please cite:
   title   = {Reputation-Weighted Robust Federated Learning for Imbalanced
              Drone Intrusion Detection, and the Probe-Optimal Adversary
              that Defeats the Defense Class},
-  author  = {[Author One] and [Author Two] and [Author Three]},
+  author  = {Mohamad Khairi Ishak, Md. Alamgir Hossain, Rana Junaid},
   journal = {Journal of King Saud University -- Computer and Information Sciences},
   year    = {2026}
 }
@@ -212,4 +212,4 @@ AI-assisted tools (Claude, Opus 4.8, Anthropic) were used to assist with manuscr
 
 ## Contact
 
-Maintainer: **[Name]** — [email] — [Alamgir-JUST](https://github.com/Alamgir-JUST)
+Maintainer: **[Md. Alamgir Hossain]** — [alamgir.cse14.just@gmail.com] — [Alamgir-JUST](https://github.com/Alamgir-JUST)
